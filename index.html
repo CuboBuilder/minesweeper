@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Minesweeper</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="window">
+    <div class="menu-bar">
+        <div class="menu-item">
+            Game
+            <div class="dropdown">
+                <div class="dropdown-item" onclick="setDifficulty('beginner')">Beginner</div>
+                <div class="dropdown-item" onclick="setDifficulty('intermediate')">Intermediate</div>
+                <div class="dropdown-item" onclick="setDifficulty('expert')">Expert</div>
+            </div>
+        </div>
+    </div>
+    <div class="game-container">
+        <div class="game-header">
+            <div class="lcd-display" id="mine-counter">
+                <img class="lcd-digit" src="textures/lcd/0.png" alt="0">
+                <img class="lcd-digit" src="textures/lcd/1.png" alt="1">
+                <img class="lcd-digit" src="textures/lcd/0.png" alt="0">
+            </div>
+            <div class="smile-button" id="smile-btn" onmousedown="handleSmilePress()" onmouseup="handleSmileRelease()" onclick="newGame()">
+                <img id="smile-img" src="textures/smile/main.png" alt="smile">
+            </div>
+            <div class="lcd-display" id="time-counter">
+                <img class="lcd-digit" src="textures/lcd/0.png" alt="0">
+                <img class="lcd-digit" src="textures/lcd/0.png" alt="0">
+                <img class="lcd-digit" src="textures/lcd/0.png" alt="0">
+            </div>
+        </div>
+        <div class="game-grid" id="minefield"></div>
+    </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>

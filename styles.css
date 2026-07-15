@@ -1,0 +1,18 @@
+body { background-color: #C0C0C0; font-family: "Tahoma", sans-serif; font-size: 11px; margin: 0; padding: 10px; user-select: none; -webkit-user-select: none; }
+.window { border-top: 2px solid #FFF; border-left: 2px solid #FFF; border-right: 2px solid #808080; border-bottom: 2px solid #808080; background-color: #C0C0C0; display: inline-block; padding: 1px; }
+.menu-bar { display: flex; gap: 10px; padding: 2px 6px; cursor: default; }
+.menu-item { position: relative; padding: 2px 5px; }
+.menu-item:hover { background-color: #0A246A; color: #FFF; }
+.dropdown { display: none; position: absolute; top: 100%; left: 0; background-color: #C0C0C0; color: #000; border-top: 1px solid #FFF; border-left: 1px solid #FFF; border-right: 2px solid #808080; border-bottom: 2px solid #808080; z-index: 100; min-width: 120px; box-shadow: 2px 2px 5px rgba(0,0,0,0.3); }
+.menu-item:hover .dropdown { display: block; }
+.dropdown-item { padding: 4px 15px; cursor: default; display: flex; justify-content: space-between; }
+.dropdown-item:hover { background-color: #0A246A; color: #FFF; }
+.dropdown-separator { height: 1px; background-color: #808080; border-bottom: 1px solid #FFF; margin: 3px 0; }
+.game-container { border-top: 3px solid #808080; border-left: 3px solid #808080; border-right: 3px solid #FFF; border-bottom: 3px solid #FFF; padding: 6px; background-color: #C0C0C0; }
+.game-header { border-top: 2px solid #808080; border-left: 2px solid #808080; border-right: 2px solid #FFF; border-bottom: 2px solid #FFF; display: flex; justify-content: space-between; align-items: center; padding: 4px 7px; margin-bottom: 6px; }
+.lcd-display { display: flex; background-color: #000; border-top: 1px solid #808080; border-left: 1px solid #808080; border-right: 1px solid #FFF; border-bottom: 1px solid #FFF; }
+.lcd-digit { width: 13px; height: 23px; display: block; }
+.smile-button { width: 26px; height: 26px; display: flex; align-items: center; justify-content: center; cursor: default; }
+.smile-button img { width: 26px; height: 26px; }
+.game-grid { border-top: 3px solid #808080; border-left: 3px solid #808080; border-right: 3px solid #FFF; border-bottom: 3px solid #FFF; display: grid; }
+.cell { width: 16px; height: 16px; background-size: cover; image-rendering: pixelated; }
